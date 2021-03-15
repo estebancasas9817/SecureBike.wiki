@@ -1,1 +1,1 @@
-![](https://github.com/estebancasas9817/SecureBike/blob/main/wiki_img/WhatsApp%20Image%202021-03-09%20at%2008.00.27.jpeg)
+![](https://github.com/estebancasas9817/SecureBike/blob/main/wiki_img/Clase%20UML.png)

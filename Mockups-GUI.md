@@ -1,1 +1,0 @@
-<img src=https://github.com/estebancasas9817/SecureBike/blob/main/wiki_img/Proyecto-3.png width="100%">

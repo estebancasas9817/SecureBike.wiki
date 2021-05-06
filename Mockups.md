@@ -1,1 +1,0 @@
-![](https://github.com/estebancasas9817/SecureBike/blob/main/wiki_img/0c70e89c-4621-41e3-b5d1-2683f8a27feb.jpg)
